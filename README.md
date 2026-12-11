@@ -76,7 +76,7 @@ SmartBuy_AI/
 
 ## Important limitations and production improvements
 
-- Google Shopping results depend on SerpAPI availability, account limits, region and the returned listings.
+- Google Shopping results depend on RapidAPI availability, account limits, region and the returned listings.
 - Retailer-specific APIs/affiliate feeds are preferable for production. Respect each provider's terms, rate limits and robots/access rules; do not scrape sites in violation of their terms.
 - Search result titles are not proof that two listings are the exact same SKU. Production matching should use GTIN/EAN/UPC, manufacturer part number, model, storage, colour and other variant attributes. The current app intentionally labels uncertain matches as possible.
 - A listed MRP or percentage-off badge is not proof of a genuine discount. Genuine validation requires trustworthy historical price observations for the same SKU and seller.
